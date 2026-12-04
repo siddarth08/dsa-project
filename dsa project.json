@@ -1,0 +1,14 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Playlist",
+      "type": "shell",
+      "command": "g++",
+      "args": ["-std=c++17", "-Wall", "-Wextra", "-g", "main.cpp", "-o", "playlist"],
+      "options": { "cwd": "${workspaceFolder}" },
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
